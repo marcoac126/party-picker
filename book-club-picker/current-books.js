@@ -1,6 +1,6 @@
 // Generated weekly by scripts/update-books.mjs from Apple Books' US top-paid chart. Do not edit by hand.
 window.CURRENT_BOOKS = {
- "updated": "2026-11-23",
+ "updated": "2026-12-01",
  "books": [
   [
    "The Murder Trial",
@@ -8,203 +8,8 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "All In",
-   "David Baldacci",
-   "current"
-  ],
-  [
-   "Birth of the Witch",
-   "Nora Roberts",
-   "current"
-  ],
-  [
-   "The Hollow",
-   "Michael Connelly",
-   "current"
-  ],
-  [
-   "The Calamity Club",
-   "Kathryn Stockett",
-   "current"
-  ],
-  [
-   "Red Rising",
-   "Pierce Brown",
-   "current"
-  ],
-  [
-   "The French Illusion",
-   "John Grisham",
-   "current"
-  ],
-  [
-   "A Court of Splintered Harmony",
-   "Sarah J. Maas",
-   "current"
-  ],
-  [
-   "Atmosphere: A GMA Book Club Pick",
-   "Taylor Jenkins Reid",
-   "current"
-  ],
-  [
-   "Solace in Winter",
-   "Mary Lawson",
-   "current"
-  ],
-  [
-   "Chain Reaction",
-   "Lee Child & Andrew Child",
-   "current"
-  ],
-  [
-   "Split Second: Thirty-Two Switcheroo",
-   "Janet Evanovich",
-   "current"
-  ],
-  [
-   "Stuart Woods' Hostile Intent",
-   "Brett Battles",
-   "current"
-  ],
-  [
-   "The Nightingale",
-   "Kristin Hannah",
-   "current"
-  ],
-  [
-   "Celebration",
-   "Danielle Steel",
-   "current"
-  ],
-  [
-   "Theo of Golden",
-   "Allen Levi",
-   "current"
-  ],
-  [
-   "Mad Mabel",
-   "Sally Hepworth",
-   "current"
-  ],
-  [
-   "Hollow Bones",
-   "Jodi Picoult",
-   "current"
-  ],
-  [
-   "Fever Beach",
-   "Carl Hiaasen",
-   "current"
-  ],
-  [
-   "The Secrets We Hide",
-   "Karin Slaughter",
-   "current"
-  ],
-  [
-   "The Wife He Kept Off the Record",
-   "Lena Marsh",
-   "current"
-  ],
-  [
-   "Conspiracy Theory",
-   "Phillip Margolin",
-   "current"
-  ],
-  [
-   "Whistler",
-   "Ann Patchett",
-   "current"
-  ],
-  [
-   "The Lazarus Moment",
-   "J. Robert Kennedy",
-   "current"
-  ],
-  [
-   "Partita",
-   "Barbara Kingsolver",
-   "current"
-  ],
-  [
-   "Whale Harbor",
-   "Mary Beth Keane",
-   "current"
-  ],
-  [
-   "The Collateral Heart",
-   "Jeffery Deaver",
-   "current"
-  ],
-  [
-   "The Story Keeper",
-   "Kelly Rimmer",
-   "current"
-  ],
-  [
-   "In the Woods",
-   "Tana French",
-   "current"
-  ],
-  [
-   "Yesteryear: A GMA Book Club Pick",
-   "Caro Claire Burke",
-   "current"
-  ],
-  [
-   "Mystery",
-   "Jonathan Kellerman",
-   "current"
-  ],
-  [
-   "The Pirate Queen",
-   "Ariel Lawhon",
-   "current"
-  ],
-  [
-   "The Best Is Yet to Come",
-   "Diana Palmer",
-   "current"
-  ],
-  [
-   "A Court of Thorns and Roses",
-   "Sarah J. Maas",
-   "current"
-  ],
-  [
-   "The Water Dancer",
-   "Ta-Nehisi Coates",
-   "current"
-  ],
-  [
-   "The Last Library of Paris",
-   "Kerry Barrett",
-   "current"
-  ],
-  [
-   "The Wife He Filed Under Business",
-   "Lena Marsh",
-   "current"
-  ],
-  [
-   "Living on the Edge",
-   "Susan Mallery",
-   "current"
-  ],
-  [
-   "American Hagwon",
-   "Min Jin Lee",
-   "current"
-  ],
-  [
-   "Miss Wolcott's Ghost",
-   "Louise Penny",
-   "current"
-  ],
-  [
-   "Sugar and Salt",
-   "Susan Wiggs",
+   "Tom Clancy The Coldest War",
+   "M.P. Woodward",
    "current"
   ],
   [
@@ -213,18 +18,218 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "Holiday Bliss",
-   "Kat Mizera",
+   "Pachinko",
+   "Min Jin Lee",
    "current"
   ],
   [
-   "The Three-Body Problem",
-   "Cixin Liu & Ken Liu",
+   "All In",
+   "David Baldacci",
    "current"
   ],
   [
-   "Daddy Issues",
-   "Sofia Franklyn",
+   "Visions of Sugar Plums",
+   "Janet Evanovich",
+   "current"
+  ],
+  [
+   "Giving in to the Goalie",
+   "Brenda Rothert",
+   "current"
+  ],
+  [
+   "The Calamity Club",
+   "Kathryn Stockett",
+   "current"
+  ],
+  [
+   "The Catcher in the Rye",
+   "J. D. Salinger",
+   "current"
+  ],
+  [
+   "Nightshade",
+   "Michael Connelly",
+   "current"
+  ],
+  [
+   "Echo Burning",
+   "Lee Child",
+   "current"
+  ],
+  [
+   "The Hollow",
+   "Michael Connelly",
+   "current"
+  ],
+  [
+   "Chain Reaction",
+   "Lee Child & Andrew Child",
+   "current"
+  ],
+  [
+   "Birth of the Witch",
+   "Nora Roberts",
+   "current"
+  ],
+  [
+   "The Psychology of Money",
+   "Morgan Housel",
+   "current"
+  ],
+  [
+   "Tribute",
+   "Nora Roberts",
+   "current"
+  ],
+  [
+   "The French Illusion",
+   "John Grisham",
+   "current"
+  ],
+  [
+   "This Story Might Save Your Life",
+   "Tiffany Crum",
+   "current"
+  ],
+  [
+   "Mad Mabel",
+   "Sally Hepworth",
+   "current"
+  ],
+  [
+   "A Court of Splintered Harmony",
+   "Sarah J. Maas",
+   "current"
+  ],
+  [
+   "The Five-Star Weekend",
+   "Elin Hilderbrand",
+   "current"
+  ],
+  [
+   "Red Rising",
+   "Pierce Brown",
+   "current"
+  ],
+  [
+   "Split Second: Thirty-Two Switcheroo",
+   "Janet Evanovich",
+   "current"
+  ],
+  [
+   "Theo of Golden",
+   "Allen Levi",
+   "current"
+  ],
+  [
+   "Hollow Bones",
+   "Jodi Picoult",
+   "current"
+  ],
+  [
+   "Gone Before Goodbye",
+   "Harlan Coben & Reese Witherspoon",
+   "current"
+  ],
+  [
+   "Fruit Fly",
+   "Josh Silver",
+   "current"
+  ],
+  [
+   "Voodoo River",
+   "Robert Crais",
+   "current"
+  ],
+  [
+   "Captive Hearts",
+   "Elina Emerald",
+   "current"
+  ],
+  [
+   "The Wedding People",
+   "Alison Espach",
+   "current"
+  ],
+  [
+   "Celebration",
+   "Danielle Steel",
+   "current"
+  ],
+  [
+   "The New Wife",
+   "Gemma Rogers",
+   "current"
+  ],
+  [
+   "Whistler",
+   "Ann Patchett",
+   "current"
+  ],
+  [
+   "Property of Skull",
+   "Winter Travers",
+   "current"
+  ],
+  [
+   "There Are Rivers in the Sky",
+   "Elif Shafak",
+   "current"
+  ],
+  [
+   "Pendergast",
+   "Douglas Preston & Lincoln Child",
+   "current"
+  ],
+  [
+   "Robert B. Parker's Framed",
+   "Mike Lupica",
+   "current"
+  ],
+  [
+   "The Sweetness of Water",
+   "Nathan Harris",
+   "current"
+  ],
+  [
+   "The Art of Spending Money",
+   "Morgan Housel",
+   "current"
+  ],
+  [
+   "Solace in Winter",
+   "Mary Lawson",
+   "current"
+  ],
+  [
+   "Secrets",
+   "Bob Woodward",
+   "current"
+  ],
+  [
+   "The Night We Met",
+   "Abby Jimenez",
+   "current"
+  ],
+  [
+   "The Devil's Bible",
+   "Steve Berry",
+   "current"
+  ],
+  [
+   "The Nightingale",
+   "Kristin Hannah",
+   "current"
+  ],
+  [
+   "Ironwood",
+   "Michael Connelly",
+   "current"
+  ],
+  [
+   "Finding Us",
+   "Leeanna Morgan",
    "current"
   ]
  ]

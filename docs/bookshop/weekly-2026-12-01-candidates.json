@@ -1,0 +1,301 @@
+{
+ "round": "weekly-2026-12-01",
+ "made": "2026-12-01",
+ "files": [
+  "weekly-2026-12-01.csv (16)"
+ ],
+ "picks": [
+  {
+   "title": "Visions of Sugar Plums",
+   "author": "Janet Evanovich",
+   "genre": "weekly",
+   "key": "visions of sugar plums|evanovich",
+   "isbn": "9780312947040",
+   "year": 2007
+  },
+  {
+   "title": "The Calamity Club",
+   "author": "Kathryn Stockett",
+   "genre": "weekly",
+   "key": "the calamity club|stockett",
+   "isbn": "9781954118812",
+   "year": 2026
+  },
+  {
+   "title": "Nightshade",
+   "author": "Michael Connelly",
+   "genre": "weekly",
+   "key": "nightshade|connelly",
+   "isbn": "9780316588485",
+   "year": 2025
+  },
+  {
+   "title": "Echo Burning",
+   "author": "Lee Child",
+   "genre": "weekly",
+   "key": "echo burning|child",
+   "isbn": "9780515143829",
+   "year": 2008
+  },
+  {
+   "title": "The Psychology of Money",
+   "author": "Morgan Housel",
+   "genre": "weekly",
+   "key": "the psychology of money|housel",
+   "isbn": "9780857199096",
+   "year": 2021
+  },
+  {
+   "title": "Tribute",
+   "author": "Nora Roberts",
+   "genre": "weekly",
+   "key": "tribute|roberts",
+   "isbn": "9780749939229",
+   "year": 2008
+  },
+  {
+   "title": "The French Illusion",
+   "author": "John Grisham",
+   "genre": "weekly",
+   "key": "the french illusion|grisham",
+   "isbn": "9780385550543",
+   "year": 2026
+  },
+  {
+   "title": "This Story Might Save Your Life",
+   "author": "Tiffany Crum",
+   "genre": "weekly",
+   "key": "this story might save your life|crum",
+   "isbn": "9781250395238",
+   "year": 2026
+  },
+  {
+   "title": "A Court of Splintered Harmony",
+   "author": "Sarah J. Maas",
+   "genre": "weekly",
+   "key": "a court of splintered harmony|maas",
+   "isbn": "9781037200083",
+   "year": 2026
+  },
+  {
+   "title": "The Five-Star Weekend",
+   "author": "Elin Hilderbrand",
+   "genre": "weekly",
+   "key": "the five-star weekend|hilderbrand",
+   "isbn": "9780316258777",
+   "year": 2023
+  },
+  {
+   "title": "Red Rising",
+   "author": "Pierce Brown",
+   "genre": "weekly",
+   "key": "red rising|brown",
+   "isbn": "9780593871522",
+   "year": 2025
+  },
+  {
+   "title": "Gone Before Goodbye",
+   "author": "Harlan Coben & Reese Witherspoon",
+   "genre": "weekly",
+   "key": "gone before goodbye|coben",
+   "isbn": "9781538774700",
+   "year": 2025
+  },
+  {
+   "title": "Voodoo River",
+   "author": "Robert Crais",
+   "genre": "weekly",
+   "key": "voodoo river|crais",
+   "isbn": "9780786889051",
+   "year": 1995
+  },
+  {
+   "title": "The Wedding People",
+   "author": "Alison Espach",
+   "genre": "weekly",
+   "key": "the wedding people|espach",
+   "isbn": "9781250899552",
+   "year": 2026
+  },
+  {
+   "title": "The Devil's Bible",
+   "author": "Steve Berry",
+   "genre": "weekly",
+   "key": "the devil's bible|berry",
+   "isbn": "9781538770603",
+   "year": 2026
+  },
+  {
+   "title": "Ironwood",
+   "author": "Michael Connelly",
+   "genre": "weekly",
+   "key": "ironwood|connelly",
+   "isbn": "9780316595384",
+   "year": 2026
+  }
+ ],
+ "missing": [
+  {
+   "title": "The Murder Trial",
+   "author": "James Patterson & Nancy Allen",
+   "genre": "weekly",
+   "key": "the murder trial|patterson"
+  },
+  {
+   "title": "Tom Clancy The Coldest War",
+   "author": "M.P. Woodward",
+   "genre": "weekly",
+   "key": "tom clancy the coldest war|woodward"
+  },
+  {
+   "title": "The Family Cross",
+   "author": "James Patterson",
+   "genre": "weekly",
+   "key": "the family cross|patterson"
+  },
+  {
+   "title": "All In",
+   "author": "David Baldacci",
+   "genre": "weekly",
+   "key": "all in|baldacci"
+  },
+  {
+   "title": "Giving in to the Goalie",
+   "author": "Brenda Rothert",
+   "genre": "weekly",
+   "key": "giving in to the goalie|rothert"
+  },
+  {
+   "title": "The Hollow",
+   "author": "Michael Connelly",
+   "genre": "weekly",
+   "key": "the hollow|connelly"
+  },
+  {
+   "title": "Chain Reaction",
+   "author": "Lee Child & Andrew Child",
+   "genre": "weekly",
+   "key": "chain reaction|child"
+  },
+  {
+   "title": "Birth of the Witch",
+   "author": "Nora Roberts",
+   "genre": "weekly",
+   "key": "birth of the witch|roberts"
+  },
+  {
+   "title": "Mad Mabel",
+   "author": "Sally Hepworth",
+   "genre": "weekly",
+   "key": "mad mabel|hepworth"
+  },
+  {
+   "title": "Split Second: Thirty-Two Switcheroo",
+   "author": "Janet Evanovich",
+   "genre": "weekly",
+   "key": "split second|evanovich"
+  },
+  {
+   "title": "Theo of Golden",
+   "author": "Allen Levi",
+   "genre": "weekly",
+   "key": "theo of golden|levi"
+  },
+  {
+   "title": "Hollow Bones",
+   "author": "Jodi Picoult",
+   "genre": "weekly",
+   "key": "hollow bones|picoult"
+  },
+  {
+   "title": "Fruit Fly",
+   "author": "Josh Silver",
+   "genre": "weekly",
+   "key": "fruit fly|silver"
+  },
+  {
+   "title": "Captive Hearts",
+   "author": "Elina Emerald",
+   "genre": "weekly",
+   "key": "captive hearts|emerald"
+  },
+  {
+   "title": "Celebration",
+   "author": "Danielle Steel",
+   "genre": "weekly",
+   "key": "celebration|steel"
+  },
+  {
+   "title": "The New Wife",
+   "author": "Gemma Rogers",
+   "genre": "weekly",
+   "key": "the new wife|rogers"
+  },
+  {
+   "title": "Whistler",
+   "author": "Ann Patchett",
+   "genre": "weekly",
+   "key": "whistler|patchett"
+  },
+  {
+   "title": "Property of Skull",
+   "author": "Winter Travers",
+   "genre": "weekly",
+   "key": "property of skull|travers"
+  },
+  {
+   "title": "There Are Rivers in the Sky",
+   "author": "Elif Shafak",
+   "genre": "weekly",
+   "key": "there are rivers in the sky|shafak"
+  },
+  {
+   "title": "Pendergast",
+   "author": "Douglas Preston & Lincoln Child",
+   "genre": "weekly",
+   "key": "pendergast|preston"
+  },
+  {
+   "title": "Robert B. Parker's Framed",
+   "author": "Mike Lupica",
+   "genre": "weekly",
+   "key": "robert b. parker's framed|lupica"
+  },
+  {
+   "title": "The Sweetness of Water",
+   "author": "Nathan Harris",
+   "genre": "weekly",
+   "key": "the sweetness of water|harris"
+  },
+  {
+   "title": "The Art of Spending Money",
+   "author": "Morgan Housel",
+   "genre": "weekly",
+   "key": "the art of spending money|housel"
+  },
+  {
+   "title": "Solace in Winter",
+   "author": "Mary Lawson",
+   "genre": "weekly",
+   "key": "solace in winter|lawson"
+  },
+  {
+   "title": "Secrets",
+   "author": "Bob Woodward",
+   "genre": "weekly",
+   "key": "secrets|woodward"
+  },
+  {
+   "title": "The Night We Met",
+   "author": "Abby Jimenez",
+   "genre": "weekly",
+   "key": "the night we met|jimenez"
+  },
+  {
+   "title": "Finding Us",
+   "author": "Leeanna Morgan",
+   "genre": "weekly",
+   "key": "finding us|morgan"
+  }
+ ]
+}
