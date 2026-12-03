@@ -1,1 +1,10 @@
 __pycache__/
+
+# Internal docs live in the private HQ repo. Never commit them here (this repo is served publicly).
+.claude/
+docs/decisions.md
+docs/finance/
+docs/security/
+docs/ux/
+docs/marketing/*.md
+docs/marketing/data/

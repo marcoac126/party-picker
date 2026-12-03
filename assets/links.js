@@ -3,7 +3,7 @@
 // Bookshop: /a/<id>/<isbn> (documented by Bookshop) when an ISBN is known, else a plain search.
 // Libro.fm: Awin deep link (documented by Awin). Amazon: standard "tag".
 // Rules (security + finance agents):
-//  - Only fill in an ID after Mark approves and the program is listed in docs/security/third-parties.md.
+//  - Only fill in an ID after Mark approves and the program is listed in the approved third-parties list (private HQ repo).
 //  - Use only link formats the program documents.
 //  - Links with an ID get rel="sponsored", and pages show the disclosure automatically.
 //  - Plain links only: no store widgets or tracking scripts.
