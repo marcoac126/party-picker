@@ -1,94 +1,122 @@
 // Generated weekly by scripts/update-hits.mjs from Apple Music's US top songs feed. Do not edit by hand.
 window.KARAOKE_HITS = {
- "updated": "2026-11-23",
+ "updated": "2026-12-08",
  "songs": [
-  [
-   "Choosin' Texas",
-   "Ella Langley"
-  ],
-  [
-   "Last Thing You Need",
-   "Morgan Wallen"
-  ],
   [
    "All I Want for Christmas Is You",
    "Mariah Carey"
-  ],
-  [
-   "Flower In A Hurricane [From GTAVI: Original Score]",
-   "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard"
-  ],
-  [
-   "Been By Now",
-   "Morgan Wallen"
-  ],
-  [
-   "BbY WOW",
-   "KAROL G, Judeline & rusowsky"
-  ],
-  [
-   "Housewife",
-   "Tate McRae"
-  ],
-  [
-   "Underneath the Tree",
-   "Kelly Clarkson"
   ],
   [
    "Jingle Bell Rock",
    "Bobby Helms"
   ],
   [
-   "Stop The Wedding!",
-   "Ashe"
+   "Underneath the Tree",
+   "Kelly Clarkson"
   ],
   [
-   "stupid song",
-   "Olivia Rodrigo"
+   "NEW LIFE (feat. Ye)",
+   "Don Toliver"
   ],
   [
-   "Lies (feat. Lana Del Rey)",
-   "Zach Bryan & Lana Del Rey"
-  ],
-  [
-   "Be Her",
+   "Choosin' Texas",
    "Ella Langley"
-  ],
-  [
-   "I Can't Love You Anymore",
-   "Ella Langley & Morgan Wallen"
-  ],
-  [
-   "I'm The Problem",
-   "Morgan Wallen"
   ],
   [
    "Sleigh Ride",
    "The Ronettes"
   ],
   [
-   "Don't We",
+   "Rockin' Around the Christmas Tree (Single)",
+   "Brenda Lee"
+  ],
+  [
+   "Last Christmas (Single Version)",
+   "Wham!"
+  ],
+  [
+   "It's the Most Wonderful Time of the Year",
+   "Andy Williams"
+  ],
+  [
+   "Like It's Christmas",
+   "Jonas Brothers"
+  ],
+  [
+   "The Christmas Song (Merry Christmas to You)",
+   "Nat \"King\" Cole"
+  ],
+  [
+   "Santa Tell Me",
+   "Ariana Grande"
+  ],
+  [
+   "It's Beginning To Look a Lot Like Christmas",
+   "Michael Bublé"
+  ],
+  [
+   "Last Thing You Need",
    "Morgan Wallen"
   ],
   [
-   "Broken Window Serenade",
-   "Whiskey Myers"
+   "Let It Snow! Let It Snow! Let It Snow!",
+   "Dean Martin"
   ],
   [
-   "Boston",
-   "STELLA LEFTY"
+   "BbY WOW",
+   "KAROL G, Judeline & rusowsky"
   ],
   [
-   "Just In Case",
+   "Mistletoe",
+   "Justin Bieber"
+  ],
+  [
+   "Leave This Moment (feat. Malcolm Todd)",
+   "Don Toliver"
+  ],
+  [
+   "Been By Now",
    "Morgan Wallen"
   ],
   [
-   "Wasted On You",
-   "Morgan Wallen"
+   "Rudolph the Red-Nosed Reindeer",
+   "Gene Autry"
   ],
   [
-   "Thinkin’ Bout Me",
-   "Morgan Wallen"
+   "Christmas (Baby Please Come Home)",
+   "Darlene Love"
+  ],
+  [
+   "Officially Christmas",
+   "Dan + Shay"
+  ],
+  [
+   "A Holly Jolly Christmas (Single Version)",
+   "Burl Ives"
+  ],
+  [
+   "Housewife",
+   "Tate McRae"
+  ],
+  [
+   "stupid song",
+   "Olivia Rodrigo"
+  ],
+  [
+   "Flower In A Hurricane",
+   "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala"
+  ],
+  [
+   "Be Her",
+   "Ella Langley"
+  ],
+  [
+   "Please Come Home for Christmas",
+   "Eagles"
+  ],
+  [
+   "I Can't Love You Anymore",
+   "Ella Langley & Morgan Wallen"
   ]
  ]
 };

@@ -1,25 +1,30 @@
 // Generated weekly by scripts/update-books.mjs from Apple Books' US top-paid chart. Do not edit by hand.
 window.CURRENT_BOOKS = {
- "updated": "2026-12-01",
+ "updated": "2026-12-08",
  "books": [
+  [
+   "The Calamity Club",
+   "Kathryn Stockett",
+   "current"
+  ],
+  [
+   "Lucky You",
+   "Carl Hiaasen",
+   "current"
+  ],
+  [
+   "The Nickel Boys (Winner 2020 Pulitzer Prize for Fiction)",
+   "Colson Whitehead",
+   "current"
+  ],
   [
    "The Murder Trial",
    "James Patterson & Nancy Allen",
    "current"
   ],
   [
-   "Tom Clancy The Coldest War",
-   "M.P. Woodward",
-   "current"
-  ],
-  [
-   "The Family Cross",
-   "James Patterson",
-   "current"
-  ],
-  [
-   "Pachinko",
-   "Min Jin Lee",
+   "In Every Future, It's Us: Reese's Book Club",
+   "Katie Naymon",
    "current"
   ],
   [
@@ -28,68 +33,8 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "Visions of Sugar Plums",
-   "Janet Evanovich",
-   "current"
-  ],
-  [
-   "Giving in to the Goalie",
-   "Brenda Rothert",
-   "current"
-  ],
-  [
-   "The Calamity Club",
-   "Kathryn Stockett",
-   "current"
-  ],
-  [
-   "The Catcher in the Rye",
-   "J. D. Salinger",
-   "current"
-  ],
-  [
-   "Nightshade",
-   "Michael Connelly",
-   "current"
-  ],
-  [
-   "Echo Burning",
-   "Lee Child",
-   "current"
-  ],
-  [
-   "The Hollow",
-   "Michael Connelly",
-   "current"
-  ],
-  [
    "Chain Reaction",
    "Lee Child & Andrew Child",
-   "current"
-  ],
-  [
-   "Birth of the Witch",
-   "Nora Roberts",
-   "current"
-  ],
-  [
-   "The Psychology of Money",
-   "Morgan Housel",
-   "current"
-  ],
-  [
-   "Tribute",
-   "Nora Roberts",
-   "current"
-  ],
-  [
-   "The French Illusion",
-   "John Grisham",
-   "current"
-  ],
-  [
-   "This Story Might Save Your Life",
-   "Tiffany Crum",
    "current"
   ],
   [
@@ -98,23 +43,33 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
+   "The French Illusion",
+   "John Grisham",
+   "current"
+  ],
+  [
+   "The Wedding People",
+   "Alison Espach",
+   "current"
+  ],
+  [
+   "Tom Clancy The Coldest War",
+   "M.P. Woodward",
+   "current"
+  ],
+  [
+   "The Hollow",
+   "Michael Connelly",
+   "current"
+  ],
+  [
+   "Fruit Fly",
+   "Josh Silver",
+   "current"
+  ],
+  [
    "A Court of Splintered Harmony",
    "Sarah J. Maas",
-   "current"
-  ],
-  [
-   "The Five-Star Weekend",
-   "Elin Hilderbrand",
-   "current"
-  ],
-  [
-   "Red Rising",
-   "Pierce Brown",
-   "current"
-  ],
-  [
-   "Split Second: Thirty-Two Switcheroo",
-   "Janet Evanovich",
    "current"
   ],
   [
@@ -128,38 +83,43 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "Gone Before Goodbye",
-   "Harlan Coben & Reese Witherspoon",
+   "Red Rising",
+   "Pierce Brown",
    "current"
   ],
   [
-   "Fruit Fly",
-   "Josh Silver",
+   "All His Pretty Girls",
+   "Charly Cox",
    "current"
   ],
   [
-   "Voodoo River",
-   "Robert Crais",
+   "Pirate Alley",
+   "Stephen Coonts",
    "current"
   ],
   [
-   "Captive Hearts",
-   "Elina Emerald",
+   "Split Second: Thirty-Two Switcheroo",
+   "Janet Evanovich",
    "current"
   ],
   [
-   "The Wedding People",
-   "Alison Espach",
+   "Bleed",
+   "Robin Cook",
    "current"
   ],
   [
-   "Celebration",
-   "Danielle Steel",
+   "Birth of the Witch",
+   "Nora Roberts",
    "current"
   ],
   [
-   "The New Wife",
-   "Gemma Rogers",
+   "Adam and Eve",
+   "Jeffrey Archer",
+   "current"
+  ],
+  [
+   "The Whole Truth",
+   "David Baldacci",
    "current"
   ],
   [
@@ -168,18 +128,78 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "Property of Skull",
-   "Winter Travers",
+   "Women in White Coats",
+   "Olivia Campbell",
    "current"
   ],
   [
-   "There Are Rivers in the Sky",
-   "Elif Shafak",
+   "The Night of the Crash",
+   "Jessica Irena Smith",
    "current"
   ],
   [
-   "Pendergast",
-   "Douglas Preston & Lincoln Child",
+   "Daughters of Shandong",
+   "Eve J. Chung",
+   "current"
+  ],
+  [
+   "The Remains of the Day",
+   "Kazuo Ishiguro",
+   "current"
+  ],
+  [
+   "These Summer Storms",
+   "Sarah MacLean",
+   "current"
+  ],
+  [
+   "The Fifth Woman",
+   "Henning Mankell",
+   "current"
+  ],
+  [
+   "Yesteryear: A GMA Book Club Pick",
+   "Caro Claire Burke",
+   "current"
+  ],
+  [
+   "Double Tap",
+   "Vince Flynn & Don Bentley",
+   "current"
+  ],
+  [
+   "Win",
+   "Harlan Coben",
+   "current"
+  ],
+  [
+   "Whale Harbor",
+   "Mary Beth Keane",
+   "current"
+  ],
+  [
+   "The Pirate Queen",
+   "Ariel Lawhon",
+   "current"
+  ],
+  [
+   "Born to Run",
+   "Bruce Springsteen",
+   "current"
+  ],
+  [
+   "Christmas Presents",
+   "Lisa Unger",
+   "current"
+  ],
+  [
+   "The Cat of Yule Cottage",
+   "Lili Hayward",
+   "current"
+  ],
+  [
+   "London Station",
+   "David McCloskey",
    "current"
   ],
   [
@@ -188,48 +208,18 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "The Sweetness of Water",
-   "Nathan Harris",
+   "The Christmas Tree Farm",
+   "Laurie Gilmore",
    "current"
   ],
   [
-   "The Art of Spending Money",
-   "Morgan Housel",
+   "London Falling",
+   "Patrick Radden Keefe",
    "current"
   ],
   [
-   "Solace in Winter",
-   "Mary Lawson",
-   "current"
-  ],
-  [
-   "Secrets",
-   "Bob Woodward",
-   "current"
-  ],
-  [
-   "The Night We Met",
-   "Abby Jimenez",
-   "current"
-  ],
-  [
-   "The Devil's Bible",
-   "Steve Berry",
-   "current"
-  ],
-  [
-   "The Nightingale",
-   "Kristin Hannah",
-   "current"
-  ],
-  [
-   "Ironwood",
-   "Michael Connelly",
-   "current"
-  ],
-  [
-   "Finding Us",
-   "Leeanna Morgan",
+   "1984",
+   "George Orwell",
    "current"
   ]
  ]

@@ -1,0 +1,297 @@
+{
+ "round": "weekly-2026-12-08",
+ "made": "2026-12-08",
+ "files": [
+  "weekly-2026-12-08.csv (17)"
+ ],
+ "picks": [
+  {
+   "title": "The Calamity Club",
+   "author": "Kathryn Stockett",
+   "genre": "weekly",
+   "key": "the calamity club|stockett",
+   "isbn": "9781954118812",
+   "year": 2026
+  },
+  {
+   "title": "Lucky You",
+   "author": "Carl Hiaasen",
+   "genre": "weekly",
+   "key": "lucky you|hiaasen",
+   "isbn": "9781538729533",
+   "year": 2018
+  },
+  {
+   "title": "The Nickel Boys (Winner 2020 Pulitzer Prize for Fiction)",
+   "author": "Colson Whitehead",
+   "genre": "weekly",
+   "key": "the nickel boys|whitehead",
+   "isbn": "9780345804341",
+   "year": 2020
+  },
+  {
+   "title": "The French Illusion",
+   "author": "John Grisham",
+   "genre": "weekly",
+   "key": "the french illusion|grisham",
+   "isbn": "9780385550543",
+   "year": 2026
+  },
+  {
+   "title": "The Wedding People",
+   "author": "Alison Espach",
+   "genre": "weekly",
+   "key": "the wedding people|espach",
+   "isbn": "9781250899552",
+   "year": 2026
+  },
+  {
+   "title": "A Court of Splintered Harmony",
+   "author": "Sarah J. Maas",
+   "genre": "weekly",
+   "key": "a court of splintered harmony|maas",
+   "isbn": "9781037200083",
+   "year": 2026
+  },
+  {
+   "title": "Red Rising",
+   "author": "Pierce Brown",
+   "genre": "weekly",
+   "key": "red rising|brown",
+   "isbn": "9780593871522",
+   "year": 2025
+  },
+  {
+   "title": "The Whole Truth",
+   "author": "David Baldacci",
+   "genre": "weekly",
+   "key": "the whole truth|baldacci",
+   "isbn": "9780446539685",
+   "year": 2009
+  },
+  {
+   "title": "Women in White Coats",
+   "author": "Olivia Campbell",
+   "genre": "weekly",
+   "key": "women in white coats|campbell",
+   "isbn": "9780778311980",
+   "year": 2022
+  },
+  {
+   "title": "The Remains of the Day",
+   "author": "Kazuo Ishiguro",
+   "genre": "weekly",
+   "key": "the remains of the day|ishiguro",
+   "isbn": "9780886194444",
+   "year": 2008
+  },
+  {
+   "title": "These Summer Storms",
+   "author": "Sarah MacLean",
+   "genre": "weekly",
+   "key": "these summer storms|maclean",
+   "isbn": "9780593972250",
+   "year": 2025
+  },
+  {
+   "title": "The Fifth Woman",
+   "author": "Henning Mankell",
+   "genre": "weekly",
+   "key": "the fifth woman|mankell",
+   "isbn": "9780307946669",
+   "year": 2011
+  },
+  {
+   "title": "Yesteryear: A GMA Book Club Pick",
+   "author": "Caro Claire Burke",
+   "genre": "weekly",
+   "key": "yesteryear|burke",
+   "isbn": "9780593804216",
+   "year": 2026
+  },
+  {
+   "title": "Win",
+   "author": "Harlan Coben",
+   "genre": "weekly",
+   "key": "win|coben",
+   "isbn": "9781538748244",
+   "year": 2022
+  },
+  {
+   "title": "The Pirate Queen",
+   "author": "Ariel Lawhon",
+   "genre": "weekly",
+   "key": "the pirate queen|lawhon",
+   "isbn": "9780385550345",
+   "year": 2026
+  },
+  {
+   "title": "Born to Run",
+   "author": "Bruce Springsteen",
+   "genre": "weekly",
+   "key": "born to run|springsteen",
+   "isbn": "9781501141522",
+   "year": 2017
+  },
+  {
+   "title": "The Christmas Tree Farm",
+   "author": "Laurie Gilmore",
+   "genre": "weekly",
+   "key": "the christmas tree farm|gilmore",
+   "isbn": "9780008759865",
+   "year": 2025
+  }
+ ],
+ "missing": [
+  {
+   "title": "The Murder Trial",
+   "author": "James Patterson & Nancy Allen",
+   "genre": "weekly",
+   "key": "the murder trial|patterson"
+  },
+  {
+   "title": "In Every Future, It's Us: Reese's Book Club",
+   "author": "Katie Naymon",
+   "genre": "weekly",
+   "key": "in every future it's us|naymon"
+  },
+  {
+   "title": "All In",
+   "author": "David Baldacci",
+   "genre": "weekly",
+   "key": "all in|baldacci"
+  },
+  {
+   "title": "Chain Reaction",
+   "author": "Lee Child & Andrew Child",
+   "genre": "weekly",
+   "key": "chain reaction|child"
+  },
+  {
+   "title": "Mad Mabel",
+   "author": "Sally Hepworth",
+   "genre": "weekly",
+   "key": "mad mabel|hepworth"
+  },
+  {
+   "title": "Tom Clancy The Coldest War",
+   "author": "M.P. Woodward",
+   "genre": "weekly",
+   "key": "tom clancy the coldest war|woodward"
+  },
+  {
+   "title": "The Hollow",
+   "author": "Michael Connelly",
+   "genre": "weekly",
+   "key": "the hollow|connelly"
+  },
+  {
+   "title": "Fruit Fly",
+   "author": "Josh Silver",
+   "genre": "weekly",
+   "key": "fruit fly|silver"
+  },
+  {
+   "title": "Theo of Golden",
+   "author": "Allen Levi",
+   "genre": "weekly",
+   "key": "theo of golden|levi"
+  },
+  {
+   "title": "Hollow Bones",
+   "author": "Jodi Picoult",
+   "genre": "weekly",
+   "key": "hollow bones|picoult"
+  },
+  {
+   "title": "All His Pretty Girls",
+   "author": "Charly Cox",
+   "genre": "weekly",
+   "key": "all his pretty girls|cox"
+  },
+  {
+   "title": "Pirate Alley",
+   "author": "Stephen Coonts",
+   "genre": "weekly",
+   "key": "pirate alley|coonts"
+  },
+  {
+   "title": "Split Second: Thirty-Two Switcheroo",
+   "author": "Janet Evanovich",
+   "genre": "weekly",
+   "key": "split second|evanovich"
+  },
+  {
+   "title": "Bleed",
+   "author": "Robin Cook",
+   "genre": "weekly",
+   "key": "bleed|cook"
+  },
+  {
+   "title": "Birth of the Witch",
+   "author": "Nora Roberts",
+   "genre": "weekly",
+   "key": "birth of the witch|roberts"
+  },
+  {
+   "title": "Adam and Eve",
+   "author": "Jeffrey Archer",
+   "genre": "weekly",
+   "key": "adam and eve|archer"
+  },
+  {
+   "title": "Whistler",
+   "author": "Ann Patchett",
+   "genre": "weekly",
+   "key": "whistler|patchett"
+  },
+  {
+   "title": "The Night of the Crash",
+   "author": "Jessica Irena Smith",
+   "genre": "weekly",
+   "key": "the night of the crash|smith"
+  },
+  {
+   "title": "Daughters of Shandong",
+   "author": "Eve J. Chung",
+   "genre": "weekly",
+   "key": "daughters of shandong|chung"
+  },
+  {
+   "title": "Double Tap",
+   "author": "Vince Flynn & Don Bentley",
+   "genre": "weekly",
+   "key": "double tap|flynn"
+  },
+  {
+   "title": "Whale Harbor",
+   "author": "Mary Beth Keane",
+   "genre": "weekly",
+   "key": "whale harbor|keane"
+  },
+  {
+   "title": "The Cat of Yule Cottage",
+   "author": "Lili Hayward",
+   "genre": "weekly",
+   "key": "the cat of yule cottage|hayward"
+  },
+  {
+   "title": "London Station",
+   "author": "David McCloskey",
+   "genre": "weekly",
+   "key": "london station|mccloskey"
+  },
+  {
+   "title": "Robert B. Parker's Framed",
+   "author": "Mike Lupica",
+   "genre": "weekly",
+   "key": "robert b. parker's framed|lupica"
+  },
+  {
+   "title": "London Falling",
+   "author": "Patrick Radden Keefe",
+   "genre": "weekly",
+   "key": "london falling|keefe"
+  }
+ ]
+}
