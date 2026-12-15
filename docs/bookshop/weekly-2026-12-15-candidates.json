@@ -1,0 +1,293 @@
+{
+ "round": "weekly-2026-12-15",
+ "made": "2026-12-15",
+ "files": [
+  "weekly-2026-12-15.csv (12)"
+ ],
+ "picks": [
+  {
+   "title": "The Calamity Club",
+   "author": "Kathryn Stockett",
+   "genre": "weekly",
+   "key": "the calamity club|stockett",
+   "isbn": "9781954118812",
+   "year": 2026
+  },
+  {
+   "title": "The French Illusion",
+   "author": "John Grisham",
+   "genre": "weekly",
+   "key": "the french illusion|grisham",
+   "isbn": "9780385550543",
+   "year": 2026
+  },
+  {
+   "title": "A Court of Splintered Harmony",
+   "author": "Sarah J. Maas",
+   "genre": "weekly",
+   "key": "a court of splintered harmony|maas",
+   "isbn": "9781037200083",
+   "year": 2026
+  },
+  {
+   "title": "Red Rising",
+   "author": "Pierce Brown",
+   "genre": "weekly",
+   "key": "red rising|brown",
+   "isbn": "9780593871522",
+   "year": 2025
+  },
+  {
+   "title": "Run, Rose, Run",
+   "author": "James Patterson & Dolly Parton",
+   "genre": "weekly",
+   "key": "run rose run|patterson",
+   "isbn": "9781538723968",
+   "year": 2023
+  },
+  {
+   "title": "The Pirate Queen",
+   "author": "Ariel Lawhon",
+   "genre": "weekly",
+   "key": "the pirate queen|lawhon",
+   "isbn": "9780385550345",
+   "year": 2026
+  },
+  {
+   "title": "Elantris",
+   "author": "Brandon Sanderson",
+   "genre": "weekly",
+   "key": "elantris|sanderson",
+   "isbn": "9781473217706",
+   "year": 2016
+  },
+  {
+   "title": "Kin",
+   "author": "Tayari Jones",
+   "genre": "weekly",
+   "key": "kin|jones",
+   "isbn": "9780525659181",
+   "year": 2026
+  },
+  {
+   "title": "I'm Glad My Mom Died",
+   "author": "Jennette McCurdy",
+   "genre": "weekly",
+   "key": "i'm glad my mom died|mccurdy",
+   "isbn": "9781668022849",
+   "year": 2022
+  },
+  {
+   "title": "None of This Is True",
+   "author": "Lisa Jewell",
+   "genre": "weekly",
+   "key": "none of this is true|jewell",
+   "isbn": "9781668024287",
+   "year": 2023
+  },
+  {
+   "title": "Murderland",
+   "author": "Caroline Fraser",
+   "genre": "weekly",
+   "key": "murderland|fraser",
+   "isbn": "9780593657225",
+   "year": 2025
+  },
+  {
+   "title": "Spinster",
+   "author": "Suzanne G. Rogers",
+   "genre": "weekly",
+   "key": "spinster|rogers",
+   "isbn": "9780990756118",
+   "year": 2017
+  }
+ ],
+ "missing": [
+  {
+   "title": "Private Monaco",
+   "author": "James Patterson & Adam Hamdy",
+   "genre": "weekly",
+   "key": "private monaco|patterson"
+  },
+  {
+   "title": "The Captain",
+   "author": "Juliette N Banks",
+   "genre": "weekly",
+   "key": "the captain|banks"
+  },
+  {
+   "title": "In the Dead of Winter",
+   "author": "D.K. Hood",
+   "genre": "weekly",
+   "key": "in the dead of winter|hood"
+  },
+  {
+   "title": "Blood Money",
+   "author": "Fern Michaels",
+   "genre": "weekly",
+   "key": "blood money|michaels"
+  },
+  {
+   "title": "Theo of Golden",
+   "author": "Allen Levi",
+   "genre": "weekly",
+   "key": "theo of golden|levi"
+  },
+  {
+   "title": "Battle Mountain",
+   "author": "C. J. Box",
+   "genre": "weekly",
+   "key": "battle mountain|box"
+  },
+  {
+   "title": "Adam and Eve",
+   "author": "Jeffrey Archer",
+   "genre": "weekly",
+   "key": "adam and eve|archer"
+  },
+  {
+   "title": "Mad Mabel",
+   "author": "Sally Hepworth",
+   "genre": "weekly",
+   "key": "mad mabel|hepworth"
+  },
+  {
+   "title": "All In",
+   "author": "David Baldacci",
+   "genre": "weekly",
+   "key": "all in|baldacci"
+  },
+  {
+   "title": "Patience",
+   "author": "Carrie Ann Ryan",
+   "genre": "weekly",
+   "key": "patience|ryan"
+  },
+  {
+   "title": "The AI Advantage",
+   "author": "Tony Robbins & Dean Graziosi",
+   "genre": "weekly",
+   "key": "the ai advantage|robbins"
+  },
+  {
+   "title": "In Every Future, It's Us: Reese's Book Club",
+   "author": "Katie Naymon",
+   "genre": "weekly",
+   "key": "in every future it's us|naymon"
+  },
+  {
+   "title": "The Hollow",
+   "author": "Michael Connelly",
+   "genre": "weekly",
+   "key": "the hollow|connelly"
+  },
+  {
+   "title": "Chain Reaction",
+   "author": "Lee Child & Andrew Child",
+   "genre": "weekly",
+   "key": "chain reaction|child"
+  },
+  {
+   "title": "Hollow Bones",
+   "author": "Jodi Picoult",
+   "genre": "weekly",
+   "key": "hollow bones|picoult"
+  },
+  {
+   "title": "Whistler",
+   "author": "Ann Patchett",
+   "genre": "weekly",
+   "key": "whistler|patchett"
+  },
+  {
+   "title": "The Murder Trial",
+   "author": "James Patterson & Nancy Allen",
+   "genre": "weekly",
+   "key": "the murder trial|patterson"
+  },
+  {
+   "title": "Chief",
+   "author": "Elle James",
+   "genre": "weekly",
+   "key": "chief|james"
+  },
+  {
+   "title": "The Night of the Crash",
+   "author": "Jessica Irena Smith",
+   "genre": "weekly",
+   "key": "the night of the crash|smith"
+  },
+  {
+   "title": "Skating on a Thread",
+   "author": "Sally Goldenbaum",
+   "genre": "weekly",
+   "key": "skating on a thread|goldenbaum"
+  },
+  {
+   "title": "Tom Clancy The Coldest War",
+   "author": "M.P. Woodward",
+   "genre": "weekly",
+   "key": "tom clancy the coldest war|woodward"
+  },
+  {
+   "title": "American Hagwon",
+   "author": "Min Jin Lee",
+   "genre": "weekly",
+   "key": "american hagwon|lee"
+  },
+  {
+   "title": "Double Tap",
+   "author": "Vince Flynn & Don Bentley",
+   "genre": "weekly",
+   "key": "double tap|flynn"
+  },
+  {
+   "title": "The Texas Cowboy’s Christmas Miracle",
+   "author": "Debra Holt",
+   "genre": "weekly",
+   "key": "the texas cowboy's christmas miracle|holt"
+  },
+  {
+   "title": "A Patchwork Planet",
+   "author": "Anne Tyler",
+   "genre": "weekly",
+   "key": "a patchwork planet|tyler"
+  },
+  {
+   "title": "Solace in Winter",
+   "author": "Mary Lawson",
+   "genre": "weekly",
+   "key": "solace in winter|lawson"
+  },
+  {
+   "title": "Mixed Up Murder",
+   "author": "Leslie Langtry",
+   "genre": "weekly",
+   "key": "mixed up murder|langtry"
+  },
+  {
+   "title": "Whale Harbor",
+   "author": "Mary Beth Keane",
+   "genre": "weekly",
+   "key": "whale harbor|keane"
+  },
+  {
+   "title": "How Not to Hurt",
+   "author": "Michael Greger, M.D., FACLM",
+   "genre": "weekly",
+   "key": "how not to hurt|greger"
+  },
+  {
+   "title": "A Winter Wedding Night Dream",
+   "author": "Christina Dodd",
+   "genre": "weekly",
+   "key": "a winter wedding night dream|dodd"
+  },
+  {
+   "title": "London Falling",
+   "author": "Patrick Radden Keefe",
+   "genre": "weekly",
+   "key": "london falling|keefe"
+  }
+ ]
+}

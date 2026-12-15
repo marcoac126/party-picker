@@ -1,6 +1,6 @@
 // Generated weekly by scripts/update-hits.mjs from Apple Music's US top songs feed. Do not edit by hand.
 window.KARAOKE_HITS = {
- "updated": "2026-12-08",
+ "updated": "2026-12-15",
  "songs": [
   [
    "All I Want for Christmas Is You",
@@ -15,14 +15,6 @@ window.KARAOKE_HITS = {
    "Kelly Clarkson"
   ],
   [
-   "NEW LIFE (feat. Ye)",
-   "Don Toliver"
-  ],
-  [
-   "Choosin' Texas",
-   "Ella Langley"
-  ],
-  [
    "Sleigh Ride",
    "The Ronettes"
   ],
@@ -31,68 +23,96 @@ window.KARAOKE_HITS = {
    "Brenda Lee"
   ],
   [
-   "Last Christmas (Single Version)",
-   "Wham!"
-  ],
-  [
-   "It's the Most Wonderful Time of the Year",
-   "Andy Williams"
-  ],
-  [
-   "Like It's Christmas",
-   "Jonas Brothers"
+   "Rudolph the Red-Nosed Reindeer",
+   "Gene Autry"
   ],
   [
    "The Christmas Song (Merry Christmas to You)",
    "Nat \"King\" Cole"
   ],
   [
-   "Santa Tell Me",
-   "Ariana Grande"
-  ],
-  [
-   "It's Beginning To Look a Lot Like Christmas",
-   "Michael Bublé"
-  ],
-  [
-   "Last Thing You Need",
-   "Morgan Wallen"
-  ],
-  [
    "Let It Snow! Let It Snow! Let It Snow!",
    "Dean Martin"
   ],
   [
-   "BbY WOW",
-   "KAROL G, Judeline & rusowsky"
+   "It's the Most Wonderful Time of the Year",
+   "Andy Williams"
+  ],
+  [
+   "Last Christmas (Single Version)",
+   "Wham!"
+  ],
+  [
+   "Choosin' Texas",
+   "Ella Langley"
+  ],
+  [
+   "Like It's Christmas",
+   "Jonas Brothers"
+  ],
+  [
+   "Santa Tell Me",
+   "Ariana Grande"
   ],
   [
    "Mistletoe",
    "Justin Bieber"
   ],
   [
-   "Leave This Moment (feat. Malcolm Todd)",
-   "Don Toliver"
+   "Christmas (Baby Please Come Home)",
+   "Darlene Love"
+  ],
+  [
+   "It's Beginning To Look a Lot Like Christmas",
+   "Michael Bublé"
+  ],
+  [
+   "Step into Christmas",
+   "Elton John"
+  ],
+  [
+   "A Holly Jolly Christmas (Single Version)",
+   "Burl Ives"
+  ],
+  [
+   "Please Come Home for Christmas",
+   "Eagles"
+  ],
+  [
+   "BbY WOW",
+   "KAROL G, Judeline & rusowsky"
+  ],
+  [
+   "Last Thing You Need",
+   "Morgan Wallen"
+  ],
+  [
+   "Last Christmas",
+   "Wham!"
+  ],
+  [
+   "Cozy Little Christmas",
+   "Katy Perry"
+  ],
+  [
+   "Feliz Navidad",
+   "José Feliciano"
+  ],
+  [
+   "Run Rudolph Run",
+   "Chuck Berry"
   ],
   [
    "Been By Now",
    "Morgan Wallen"
   ],
   [
-   "Rudolph the Red-Nosed Reindeer",
-   "Gene Autry"
+   "Santa Baby",
+   "Eartha Kitt"
   ],
   [
-   "Christmas (Baby Please Come Home)",
-   "Darlene Love"
-  ],
-  [
-   "Officially Christmas",
-   "Dan + Shay"
-  ],
-  [
-   "A Holly Jolly Christmas (Single Version)",
-   "Burl Ives"
+   "What Christmas Means To Me",
+   "Stevie Wonder"
   ],
   [
    "Housewife",
@@ -103,20 +123,20 @@ window.KARAOKE_HITS = {
    "Olivia Rodrigo"
   ],
   [
+   "Santa Claus Is Coming To Town",
+   "Jackson 5"
+  ],
+  [
+   "Here Comes Santa Claus (Down Santa Claus Lane)",
+   "Doris Day"
+  ],
+  [
    "Flower In A Hurricane",
    "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala"
   ],
   [
-   "Be Her",
-   "Ella Langley"
-  ],
-  [
-   "Please Come Home for Christmas",
-   "Eagles"
-  ],
-  [
-   "I Can't Love You Anymore",
-   "Ella Langley & Morgan Wallen"
+   "Officially Christmas",
+   "Dan + Shay"
   ]
  ]
 };

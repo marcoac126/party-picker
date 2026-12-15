@@ -1,75 +1,25 @@
 // Generated weekly by scripts/update-books.mjs from Apple Books' US top-paid chart. Do not edit by hand.
 window.CURRENT_BOOKS = {
- "updated": "2026-12-08",
+ "updated": "2026-12-15",
  "books": [
   [
-   "The Calamity Club",
-   "Kathryn Stockett",
+   "Private Monaco",
+   "James Patterson & Adam Hamdy",
    "current"
   ],
   [
-   "Lucky You",
-   "Carl Hiaasen",
+   "The Captain",
+   "Juliette N Banks",
    "current"
   ],
   [
-   "The Nickel Boys (Winner 2020 Pulitzer Prize for Fiction)",
-   "Colson Whitehead",
+   "In the Dead of Winter",
+   "D.K. Hood",
    "current"
   ],
   [
-   "The Murder Trial",
-   "James Patterson & Nancy Allen",
-   "current"
-  ],
-  [
-   "In Every Future, It's Us: Reese's Book Club",
-   "Katie Naymon",
-   "current"
-  ],
-  [
-   "All In",
-   "David Baldacci",
-   "current"
-  ],
-  [
-   "Chain Reaction",
-   "Lee Child & Andrew Child",
-   "current"
-  ],
-  [
-   "Mad Mabel",
-   "Sally Hepworth",
-   "current"
-  ],
-  [
-   "The French Illusion",
-   "John Grisham",
-   "current"
-  ],
-  [
-   "The Wedding People",
-   "Alison Espach",
-   "current"
-  ],
-  [
-   "Tom Clancy The Coldest War",
-   "M.P. Woodward",
-   "current"
-  ],
-  [
-   "The Hollow",
-   "Michael Connelly",
-   "current"
-  ],
-  [
-   "Fruit Fly",
-   "Josh Silver",
-   "current"
-  ],
-  [
-   "A Court of Splintered Harmony",
-   "Sarah J. Maas",
+   "Blood Money",
+   "Fern Michaels",
    "current"
   ],
   [
@@ -78,38 +28,13 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "Hollow Bones",
-   "Jodi Picoult",
+   "The Calamity Club",
+   "Kathryn Stockett",
    "current"
   ],
   [
-   "Red Rising",
-   "Pierce Brown",
-   "current"
-  ],
-  [
-   "All His Pretty Girls",
-   "Charly Cox",
-   "current"
-  ],
-  [
-   "Pirate Alley",
-   "Stephen Coonts",
-   "current"
-  ],
-  [
-   "Split Second: Thirty-Two Switcheroo",
-   "Janet Evanovich",
-   "current"
-  ],
-  [
-   "Bleed",
-   "Robin Cook",
-   "current"
-  ],
-  [
-   "Birth of the Witch",
-   "Nora Roberts",
+   "Battle Mountain",
+   "C. J. Box",
    "current"
   ],
   [
@@ -118,8 +43,48 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "The Whole Truth",
+   "Mad Mabel",
+   "Sally Hepworth",
+   "current"
+  ],
+  [
+   "All In",
    "David Baldacci",
+   "current"
+  ],
+  [
+   "Patience",
+   "Carrie Ann Ryan",
+   "current"
+  ],
+  [
+   "The AI Advantage",
+   "Tony Robbins & Dean Graziosi",
+   "current"
+  ],
+  [
+   "In Every Future, It's Us: Reese's Book Club",
+   "Katie Naymon",
+   "current"
+  ],
+  [
+   "The French Illusion",
+   "John Grisham",
+   "current"
+  ],
+  [
+   "The Hollow",
+   "Michael Connelly",
+   "current"
+  ],
+  [
+   "Chain Reaction",
+   "Lee Child & Andrew Child",
+   "current"
+  ],
+  [
+   "Hollow Bones",
+   "Jodi Picoult",
    "current"
   ],
   [
@@ -128,8 +93,23 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "Women in White Coats",
-   "Olivia Campbell",
+   "A Court of Splintered Harmony",
+   "Sarah J. Maas",
+   "current"
+  ],
+  [
+   "Red Rising",
+   "Pierce Brown",
+   "current"
+  ],
+  [
+   "The Murder Trial",
+   "James Patterson & Nancy Allen",
+   "current"
+  ],
+  [
+   "Chief",
+   "Elle James",
    "current"
   ],
   [
@@ -138,43 +118,13 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "Daughters of Shandong",
-   "Eve J. Chung",
+   "Skating on a Thread",
+   "Sally Goldenbaum",
    "current"
   ],
   [
-   "The Remains of the Day",
-   "Kazuo Ishiguro",
-   "current"
-  ],
-  [
-   "These Summer Storms",
-   "Sarah MacLean",
-   "current"
-  ],
-  [
-   "The Fifth Woman",
-   "Henning Mankell",
-   "current"
-  ],
-  [
-   "Yesteryear: A GMA Book Club Pick",
-   "Caro Claire Burke",
-   "current"
-  ],
-  [
-   "Double Tap",
-   "Vince Flynn & Don Bentley",
-   "current"
-  ],
-  [
-   "Win",
-   "Harlan Coben",
-   "current"
-  ],
-  [
-   "Whale Harbor",
-   "Mary Beth Keane",
+   "Run, Rose, Run",
+   "James Patterson & Dolly Parton",
    "current"
   ],
   [
@@ -183,43 +133,93 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "Born to Run",
-   "Bruce Springsteen",
+   "Elantris",
+   "Brandon Sanderson",
    "current"
   ],
   [
-   "Christmas Presents",
-   "Lisa Unger",
+   "Tom Clancy The Coldest War",
+   "M.P. Woodward",
    "current"
   ],
   [
-   "The Cat of Yule Cottage",
-   "Lili Hayward",
+   "American Hagwon",
+   "Min Jin Lee",
    "current"
   ],
   [
-   "London Station",
-   "David McCloskey",
+   "Kin",
+   "Tayari Jones",
    "current"
   ],
   [
-   "Robert B. Parker's Framed",
-   "Mike Lupica",
+   "Double Tap",
+   "Vince Flynn & Don Bentley",
    "current"
   ],
   [
-   "The Christmas Tree Farm",
-   "Laurie Gilmore",
+   "The Nightingale",
+   "Kristin Hannah",
+   "current"
+  ],
+  [
+   "The Texas Cowboy’s Christmas Miracle",
+   "Debra Holt",
+   "current"
+  ],
+  [
+   "A Patchwork Planet",
+   "Anne Tyler",
+   "current"
+  ],
+  [
+   "Solace in Winter",
+   "Mary Lawson",
+   "current"
+  ],
+  [
+   "Mixed Up Murder",
+   "Leslie Langtry",
+   "current"
+  ],
+  [
+   "Whale Harbor",
+   "Mary Beth Keane",
+   "current"
+  ],
+  [
+   "I'm Glad My Mom Died",
+   "Jennette McCurdy",
+   "current"
+  ],
+  [
+   "How Not to Hurt",
+   "Michael Greger, M.D., FACLM",
+   "current"
+  ],
+  [
+   "None of This Is True",
+   "Lisa Jewell",
+   "current"
+  ],
+  [
+   "Murderland",
+   "Caroline Fraser",
+   "current"
+  ],
+  [
+   "A Winter Wedding Night Dream",
+   "Christina Dodd",
+   "current"
+  ],
+  [
+   "Spinster",
+   "Suzanne G. Rogers",
    "current"
   ],
   [
    "London Falling",
    "Patrick Radden Keefe",
-   "current"
-  ],
-  [
-   "1984",
-   "George Orwell",
    "current"
   ]
  ]
