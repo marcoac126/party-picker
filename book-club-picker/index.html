@@ -22,7 +22,7 @@
 <meta name="theme-color" content="#2B1342">
 <meta name="color-scheme" content="dark">
 <link rel="stylesheet" href="../assets/style.css?v=20261113a">
-<link rel="preload" href="library.json?v=20261121b" as="fetch" crossorigin>
+<link rel="preload" href="library.json?v=20261214a" as="fetch" crossorigin>
 <style>
 /* Book club page only (v2: filters above the wheel). */
 h1 { font-size: clamp(1.75rem, 7vw, 3rem); }
@@ -81,7 +81,7 @@ h1 { font-size: clamp(1.75rem, 7vw, 3rem); }
 
 <main class="wrap">
   <h1>Book club picker &amp; random book generator</h1>
-  <p class="lede" id="lede">Books are already on the wheel. Filter by occasion, mood, or genre, then spin.</p>
+  <p class="lede" id="lede">Books are already on the wheel. Spin for a random book, or filter by occasion, mood, or genre first.</p>
 
   <div class="filter-card" id="filter-card">
     <div class="ft-row">
@@ -245,7 +245,7 @@ h1 { font-size: clamp(1.75rem, 7vw, 3rem); }
   const STORE_KEY = 'pp-bookclub-v2';
   const SHARE_KEY = 'pp-bookclub-lastshare'; // { sig, count, date } of the club list last shared from this browser
   const MAX_BOOKS = 60;                       // share.js limit
-  const LIBRARY_URL = 'library.json?v=20261121b';
+  const LIBRARY_URL = 'library.json?v=20261214a';
   const $ = (id) => document.getElementById(id);
   const spinBtn = $('spin'), result = $('result'), resultLive = $('result-live');
   const clubTA = $('club-entries'), hostTA = $('host-entries');
@@ -355,7 +355,8 @@ h1 { font-size: clamp(1.75rem, 7vw, 3rem); }
       if (!b || typeof b !== 'object') return;
       const t = str(b.t, 120), a = str(b.a, 100);
       if (!t || byKey.has(keyOf(t, a))) return;
-      const book = { t, a, g: G.has(b.g) ? b.g : '', m: ids(b.m, M), o: ids(b.o, O).filter((x) => x !== 'popular'), r: str(b.r, 140) };
+      const book = { t, a, g: G.has(b.g) ? b.g : '', m: ids(b.m, M), o: ids(b.o, O).filter((x) => x !== 'popular'), r: str(b.r, 140),
+        p: Number.isInteger(b.p) && b.p >= 40 && b.p <= 2000 ? b.p : 0 };
       byKey.set(keyOf(t, a), book); out.push(book);
     });
     // Weekly bestsellers (current-books.js) become the "Popular this week" occasion.
@@ -474,6 +475,8 @@ h1 { font-size: clamp(1.75rem, 7vw, 3rem); }
     if (!host) {
       const book = byKey.get(keyOf(title, author));
       const parts = tagParts(book);
+      // Length matters to clubs. Open Library's typical page count, rounded because editions vary.
+      if (book && book.p) parts.push(`About ${Math.round(book.p / 10) * 10} pages`);
       if (parts.length) {
         const tag = el('p', 'tag-line');
         parts.forEach((p, i) => {
