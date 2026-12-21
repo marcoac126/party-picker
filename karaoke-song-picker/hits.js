@@ -1,6 +1,6 @@
 // Generated weekly by scripts/update-hits.mjs from Apple Music's US top songs feed. Do not edit by hand.
 window.KARAOKE_HITS = {
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "songs": [
   [
    "All I Want for Christmas Is You",
@@ -39,20 +39,28 @@ window.KARAOKE_HITS = {
    "Andy Williams"
   ],
   [
-   "Last Christmas (Single Version)",
-   "Wham!"
-  ],
-  [
-   "Choosin' Texas",
-   "Ella Langley"
-  ],
-  [
    "Like It's Christmas",
    "Jonas Brothers"
   ],
   [
+   "Last Christmas (Single Version)",
+   "Wham!"
+  ],
+  [
    "Santa Tell Me",
    "Ariana Grande"
+  ],
+  [
+   "Step into Christmas",
+   "Elton John"
+  ],
+  [
+   "It's Beginning To Look a Lot Like Christmas",
+   "Michael Bublé"
+  ],
+  [
+   "Please Come Home for Christmas",
+   "Eagles"
   ],
   [
    "Mistletoe",
@@ -63,80 +71,96 @@ window.KARAOKE_HITS = {
    "Darlene Love"
   ],
   [
-   "It's Beginning To Look a Lot Like Christmas",
-   "Michael Bublé"
-  ],
-  [
-   "Step into Christmas",
-   "Elton John"
-  ],
-  [
    "A Holly Jolly Christmas (Single Version)",
    "Burl Ives"
   ],
   [
-   "Please Come Home for Christmas",
-   "Eagles"
-  ],
-  [
-   "BbY WOW",
-   "KAROL G, Judeline & rusowsky"
-  ],
-  [
-   "Last Thing You Need",
-   "Morgan Wallen"
+   "Choosin' Texas",
+   "Ella Langley"
   ],
   [
    "Last Christmas",
    "Wham!"
   ],
   [
-   "Cozy Little Christmas",
-   "Katy Perry"
-  ],
-  [
-   "Feliz Navidad",
-   "José Feliciano"
+   "Officially Christmas",
+   "Dan + Shay"
   ],
   [
    "Run Rudolph Run",
    "Chuck Berry"
   ],
   [
-   "Been By Now",
-   "Morgan Wallen"
+   "What Christmas Means To Me",
+   "Stevie Wonder"
   ],
   [
    "Santa Baby",
    "Eartha Kitt"
   ],
   [
-   "What Christmas Means To Me",
-   "Stevie Wonder"
-  ],
-  [
-   "Housewife",
-   "Tate McRae"
-  ],
-  [
-   "stupid song",
-   "Olivia Rodrigo"
-  ],
-  [
-   "Santa Claus Is Coming To Town",
-   "Jackson 5"
+   "Feliz Navidad",
+   "José Feliciano"
   ],
   [
    "Here Comes Santa Claus (Down Santa Claus Lane)",
    "Doris Day"
   ],
   [
-   "Flower In A Hurricane",
-   "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala"
+   "Christmas Tree Farm",
+   "Taylor Swift"
   ],
   [
-   "Officially Christmas",
-   "Dan + Shay"
+   "Santa Claus Is Coming To Town",
+   "Jackson 5"
+  ],
+  [
+   "Cozy Little Christmas",
+   "Katy Perry"
+  ],
+  [
+   "This Christmas",
+   "Donny Hathaway"
+  ],
+  [
+   "White Christmas",
+   "Bing Crosby"
+  ],
+  [
+   "You Make It Feel Like Christmas (feat. Blake Shelton)",
+   "Gwen Stefani"
+  ],
+  [
+   "Last Thing You Need",
+   "Morgan Wallen"
+  ],
+  [
+   "Santa, Can't You Hear Me",
+   "Kelly Clarkson & Ariana Grande"
+  ],
+  [
+   "BbY WOW",
+   "KAROL G, Judeline & rusowsky"
+  ],
+  [
+   "Merry Christmas",
+   "Ed Sheeran & Elton John"
+  ],
+  [
+   "Been By Now",
+   "Morgan Wallen"
+  ],
+  [
+   "Snowman",
+   "Sia"
+  ],
+  [
+   "Wonderful Christmastime (Edited Version)",
+   "Paul McCartney"
+  ],
+  [
+   "take me home (4 christmas)",
+   "Olivia Rodrigo"
   ]
  ]
 };

@@ -1,30 +1,10 @@
 // Generated weekly by scripts/update-books.mjs from Apple Books' US top-paid chart. Do not edit by hand.
 window.CURRENT_BOOKS = {
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "books": [
   [
-   "Private Monaco",
-   "James Patterson & Adam Hamdy",
-   "current"
-  ],
-  [
-   "The Captain",
-   "Juliette N Banks",
-   "current"
-  ],
-  [
-   "In the Dead of Winter",
-   "D.K. Hood",
-   "current"
-  ],
-  [
-   "Blood Money",
-   "Fern Michaels",
-   "current"
-  ],
-  [
-   "Theo of Golden",
-   "Allen Levi",
+   "Mad Mabel",
+   "Sally Hepworth",
    "current"
   ],
   [
@@ -33,58 +13,23 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "Battle Mountain",
-   "C. J. Box",
+   "Private Monaco",
+   "James Patterson & Adam Hamdy",
    "current"
   ],
   [
-   "Adam and Eve",
-   "Jeffrey Archer",
+   "Theo of Golden",
+   "Allen Levi",
    "current"
   ],
   [
-   "Mad Mabel",
-   "Sally Hepworth",
+   "Dune",
+   "Frank Herbert",
    "current"
   ],
   [
-   "All In",
-   "David Baldacci",
-   "current"
-  ],
-  [
-   "Patience",
-   "Carrie Ann Ryan",
-   "current"
-  ],
-  [
-   "The AI Advantage",
-   "Tony Robbins & Dean Graziosi",
-   "current"
-  ],
-  [
-   "In Every Future, It's Us: Reese's Book Club",
-   "Katie Naymon",
-   "current"
-  ],
-  [
-   "The French Illusion",
-   "John Grisham",
-   "current"
-  ],
-  [
-   "The Hollow",
-   "Michael Connelly",
-   "current"
-  ],
-  [
-   "Chain Reaction",
-   "Lee Child & Andrew Child",
-   "current"
-  ],
-  [
-   "Hollow Bones",
-   "Jodi Picoult",
+   "The Big Empty",
+   "Robert Crais",
    "current"
   ],
   [
@@ -93,93 +38,48 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "A Court of Splintered Harmony",
-   "Sarah J. Maas",
-   "current"
-  ],
-  [
    "Red Rising",
    "Pierce Brown",
    "current"
   ],
   [
-   "The Murder Trial",
-   "James Patterson & Nancy Allen",
+   "The Hard Line",
+   "Mark Greaney",
    "current"
   ],
   [
-   "Chief",
-   "Elle James",
+   "The French Illusion",
+   "John Grisham",
    "current"
   ],
   [
-   "The Night of the Crash",
-   "Jessica Irena Smith",
+   "All In",
+   "David Baldacci",
    "current"
   ],
   [
-   "Skating on a Thread",
-   "Sally Goldenbaum",
+   "Chain Reaction",
+   "Lee Child & Andrew Child",
    "current"
   ],
   [
-   "Run, Rose, Run",
-   "James Patterson & Dolly Parton",
+   "The Hollow",
+   "Michael Connelly",
    "current"
   ],
   [
-   "The Pirate Queen",
-   "Ariel Lawhon",
+   "CHAOS",
+   "Kat Mizera",
    "current"
   ],
   [
-   "Elantris",
-   "Brandon Sanderson",
+   "A Court of Splintered Harmony",
+   "Sarah J. Maas",
    "current"
   ],
   [
-   "Tom Clancy The Coldest War",
-   "M.P. Woodward",
-   "current"
-  ],
-  [
-   "American Hagwon",
-   "Min Jin Lee",
-   "current"
-  ],
-  [
-   "Kin",
-   "Tayari Jones",
-   "current"
-  ],
-  [
-   "Double Tap",
-   "Vince Flynn & Don Bentley",
-   "current"
-  ],
-  [
-   "The Nightingale",
-   "Kristin Hannah",
-   "current"
-  ],
-  [
-   "The Texas Cowboy’s Christmas Miracle",
-   "Debra Holt",
-   "current"
-  ],
-  [
-   "A Patchwork Planet",
-   "Anne Tyler",
-   "current"
-  ],
-  [
-   "Solace in Winter",
-   "Mary Lawson",
-   "current"
-  ],
-  [
-   "Mixed Up Murder",
-   "Leslie Langtry",
+   "Chapterhouse: Dune",
+   "Frank Herbert",
    "current"
   ],
   [
@@ -188,38 +88,148 @@ window.CURRENT_BOOKS = {
    "current"
   ],
   [
-   "I'm Glad My Mom Died",
-   "Jennette McCurdy",
+   "State of Mind, A First Family Novel",
+   "Marie Force",
    "current"
   ],
   [
-   "How Not to Hurt",
-   "Michael Greger, M.D., FACLM",
+   "In Every Future, It's Us: Reese's Book Club",
+   "Katie Naymon",
    "current"
   ],
   [
-   "None of This Is True",
-   "Lisa Jewell",
+   "The Whole Truth",
+   "David Baldacci",
    "current"
   ],
   [
-   "Murderland",
-   "Caroline Fraser",
+   "The AGI Chronicles",
+   "Kevin Roose",
    "current"
   ],
   [
-   "A Winter Wedding Night Dream",
-   "Christina Dodd",
+   "Run",
+   "Ann Patchett",
    "current"
   ],
   [
-   "Spinster",
-   "Suzanne G. Rogers",
+   "Adam and Eve",
+   "Jeffrey Archer",
+   "current"
+  ],
+  [
+   "For Richer For Poorer",
+   "Danielle Steel",
+   "current"
+  ],
+  [
+   "Leaving Time (with bonus novella Larger Than Life)",
+   "Jodi Picoult",
+   "current"
+  ],
+  [
+   "The Pirate Queen",
+   "Ariel Lawhon",
+   "current"
+  ],
+  [
+   "Hollow Bones",
+   "Jodi Picoult",
+   "current"
+  ],
+  [
+   "Yesteryear: A GMA Book Club Pick",
+   "Caro Claire Burke",
+   "current"
+  ],
+  [
+   "Hodge's Sacrifice",
+   "Winter Travers",
    "current"
   ],
   [
    "London Falling",
    "Patrick Radden Keefe",
+   "current"
+  ],
+  [
+   "Birth of the Witch",
+   "Nora Roberts",
+   "current"
+  ],
+  [
+   "American Hagwon",
+   "Min Jin Lee",
+   "current"
+  ],
+  [
+   "The Christmas Inn",
+   "Pamela M. Kelley",
+   "current"
+  ],
+  [
+   "Ryan's Place",
+   "Sherryl Woods",
+   "current"
+  ],
+  [
+   "House of Earth and Blood",
+   "Sarah J. Maas",
+   "current"
+  ],
+  [
+   "We Are All Guilty Here",
+   "Karin Slaughter",
+   "current"
+  ],
+  [
+   "Maybe You Should Talk to Someone",
+   "Lori Gottlieb",
+   "current"
+  ],
+  [
+   "Etna",
+   "Paul Yoon",
+   "current"
+  ],
+  [
+   "Kin",
+   "Tayari Jones",
+   "current"
+  ],
+  [
+   "The Nightingale",
+   "Kristin Hannah",
+   "current"
+  ],
+  [
+   "Dune Messiah",
+   "Frank Herbert",
+   "current"
+  ],
+  [
+   "Asperfell",
+   "Jamie Thomas",
+   "current"
+  ],
+  [
+   "Ceremony in Death",
+   "J. D. Robb",
+   "current"
+  ],
+  [
+   "Zero Days",
+   "Ruth Ware",
+   "current"
+  ],
+  [
+   "Rabbit Rabbit",
+   "Jennifer E. Smith",
+   "current"
+  ],
+  [
+   "Only the Beautiful",
+   "Susan Meissner",
    "current"
   ]
  ]
